@@ -19,6 +19,7 @@ export const experienceItems: ExperienceItem[] = [
       "Pursuing B.Tech in CSE with a focus on AI, full-stack development, and modern software engineering practices.",
     type: "education",
     status: "in-progress",
+    highlight: "CGPA: 8.0",
   },
   {
     id: "diploma",

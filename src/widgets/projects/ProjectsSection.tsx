@@ -93,7 +93,7 @@ function ProjectCard({
         </div>
 
         {/* Action buttons */}
-        <div className="flex items-center gap-3 mt-auto">
+        <div className="flex flex-wrap items-center gap-3 mt-auto">
           {project.githubUrl && (
             <a
               href={project.githubUrl}
@@ -110,10 +110,25 @@ function ProjectCard({
               href={project.liveUrl}
               target="_blank"
               rel="noopener noreferrer"
+              className={
+                project.appUrl
+                  ? "inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-text-secondary bg-[#18181b] border border-[#27272a] rounded-lg hover:text-white hover:border-[#3f3f46] hover:bg-[#27272a] transition-all"
+                  : "inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-black bg-white rounded-lg hover:bg-gray-200 transition-all"
+              }
+            >
+              <ExternalLink width={14} height={14} />
+              {project.appUrl ? "Landing Page" : "Live Demo"}
+            </a>
+          )}
+          {project.appUrl && (
+            <a
+              href={project.appUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-black bg-white rounded-lg hover:bg-gray-200 transition-all"
             >
               <ExternalLink width={14} height={14} />
-              Live Demo
+              Web App
             </a>
           )}
         </div>

@@ -6,7 +6,8 @@ export interface Project {
   techStack: string[];
   category: string;
   liveUrl?: string;
-  githubUrl: string;
+  appUrl?: string;
+  githubUrl?: string;
   gradient: string;
   featured: boolean;
   image: string;
@@ -32,10 +33,38 @@ export const projects: Project[] = [
       "Express.js",
     ],
     category: "Mobile App",
-    githubUrl: "https://www.noctraofficial.in/",
+    liveUrl: "https://www.noctraofficial.in/",
     gradient: "from-accent-600 via-cyan-500 to-teal-400",
     featured: true,
     image: "/project1.jpg",
+  },
+  {
+    id: "probare",
+    title: "Probare – Quality & Error Management System",
+    description:
+      "Enterprise web and Windows desktop Quality & Error Management System (QEMS) built around ISO 9001 and Six Sigma governance. Orchestrates defect logging, natural-language search, employee rebuttals, project-scoped RAG SOP advisory, 5-Whys/Fishbone RCA, CAPA workflows, and immutable audit trails.",
+    features: [
+      "Cross-platform React 19 web app & hardened Windows Electron desktop client",
+      "AI defect auto-classification, natural-language search & RAG SOP advisor",
+      "Employee dispute arbitration, 5-Whys/Fishbone RCA & 30-day CAPA effectiveness verification",
+      "8-stage ISO 9001 / Six Sigma workflow, blind auditor calibration & immutable audit ledger",
+    ],
+    techStack: [
+      "React 19",
+      "TypeScript",
+      "Electron",
+      "FastAPI",
+      "PostgreSQL",
+      "Redis",
+      "Gemini API",
+    ],
+    category: "Web & Desktop App",
+    liveUrl: "https://probare-website.vercel.app/",
+    appUrl: "https://probare.vercel.app/",
+    githubUrl: "https://github.com/Charanchandra1006/Probare",
+    gradient: "from-emerald-500 via-teal-400 to-sky-500",
+    featured: false,
+    image: "/project5.jpg",
   },
   {
     id: "intelli-credit",
