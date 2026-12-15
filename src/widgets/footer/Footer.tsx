@@ -18,7 +18,7 @@ export function Footer() {
               {siteConfig.name}
             </h3>
             <p className="text-sm text-slate-500 leading-relaxed max-w-xs">
-              Frontend Engineer crafting digital experiences with AI and modern web technologies.
+              Full-Stack & AI Developer building end-to-end web, desktop, and AI-powered applications.
             </p>
           </div>
           <div>

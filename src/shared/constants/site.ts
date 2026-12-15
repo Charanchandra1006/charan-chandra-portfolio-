@@ -1,8 +1,8 @@
 export const siteConfig = {
   name: 'M Charan Chandra',
-  title: 'M Charan Chandra | Full-stack development',
+  title: 'M Charan Chandra | Full-Stack & AI Developer',
   description:
-    'Frontend Engineer specializing in AI-powered applications and full-stack development. Building cinematic digital experiences with React, TypeScript, and modern web technologies.',
+    'Full-Stack & AI Developer building end-to-end web, desktop, and intelligent applications across React, TypeScript, Python, Node.js, and modern AI workflows.',
   url: 'https://charanchandra.dev',
   email: 'charanchandra1006@gmail.com',
   location: 'Telangana, India',

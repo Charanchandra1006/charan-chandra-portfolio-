@@ -40,7 +40,7 @@ export function HeroSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2 }}
         >
-          Full-Stack Developer crafting beautiful, functional applications that blend modern web technologies with AI to create meaningful digital experiences.
+          Full-Stack & AI Developer building end-to-end web, desktop, and intelligent applications—combining scalable backends, AI pipelines, and modern interfaces.
         </motion.p>
         </div>
 
